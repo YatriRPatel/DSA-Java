@@ -624,6 +624,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1174-immediate-food-delivery-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/YatriRPatel/DSA-Java/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/YatriRPatel/DSA-Java/tree/master/1211-queries-quality-and-percentage) |
+| [1251-average-selling-price](https://github.com/YatriRPatel/DSA-Java/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/YatriRPatel/DSA-Java/tree/master/1280-students-and-examinations) |
 | [1321-restaurant-growth](https://github.com/YatriRPatel/DSA-Java/tree/master/1321-restaurant-growth) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/YatriRPatel/DSA-Java/tree/master/1327-list-the-products-ordered-in-a-period) |
