@@ -448,6 +448,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/YatriRPatel/DSA-Java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0437-path-sum-iii](https://github.com/YatriRPatel/DSA-Java/tree/master/0437-path-sum-iii) |
+| [0538-convert-bst-to-greater-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
@@ -505,6 +506,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/YatriRPatel/DSA-Java/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/0450-delete-node-in-a-bst) |
+| [0538-convert-bst-to-greater-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
@@ -551,6 +553,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/YatriRPatel/DSA-Java/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/0450-delete-node-in-a-bst) |
+| [0538-convert-bst-to-greater-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
@@ -668,6 +671,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/0450-delete-node-in-a-bst) |
+| [0538-convert-bst-to-greater-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0538-convert-bst-to-greater-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/1373-maximum-sum-bst-in-binary-tree) |
