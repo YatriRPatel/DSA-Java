@@ -47,6 +47,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/YatriRPatel/DSA-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/YatriRPatel/DSA-Java/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YatriRPatel/DSA-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
 | ------- |
@@ -226,6 +227,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0680-valid-palindrome-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/YatriRPatel/DSA-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/YatriRPatel/DSA-Java/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YatriRPatel/DSA-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Manacher
 |  |
 | ------- |
@@ -244,6 +246,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0227-basic-calculator-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [0445-add-two-numbers-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/YatriRPatel/DSA-Java/tree/master/0509-fibonacci-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YatriRPatel/DSA-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Newton's Method
 |  |
 | ------- |
@@ -256,6 +259,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0451-sort-characters-by-frequency](https://github.com/YatriRPatel/DSA-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1552-magnetic-force-between-two-balls](https://github.com/YatriRPatel/DSA-Java/tree/master/1552-magnetic-force-between-two-balls) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YatriRPatel/DSA-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
