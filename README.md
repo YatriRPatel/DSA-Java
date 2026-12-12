@@ -29,6 +29,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0410-split-array-largest-sum](https://github.com/YatriRPatel/DSA-Java/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/YatriRPatel/DSA-Java/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/YatriRPatel/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/YatriRPatel/DSA-Java/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/YatriRPatel/DSA-Java/tree/master/0735-asteroid-collision) |
@@ -133,6 +134,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0074-search-a-2d-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/YatriRPatel/DSA-Java/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
 | [1314-matrix-block-sum](https://github.com/YatriRPatel/DSA-Java/tree/master/1314-matrix-block-sum) |
 ## Divide and Conquer
 |  |
@@ -160,6 +162,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0198-house-robber](https://github.com/YatriRPatel/DSA-Java/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/YatriRPatel/DSA-Java/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/YatriRPatel/DSA-Java/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/YatriRPatel/DSA-Java/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/YatriRPatel/DSA-Java/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -586,6 +589,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0199-binary-tree-right-side-view](https://github.com/YatriRPatel/DSA-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0662-maximum-width-of-binary-tree) |
