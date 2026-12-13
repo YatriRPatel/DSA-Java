@@ -40,6 +40,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/YatriRPatel/DSA-Java/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/YatriRPatel/DSA-Java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/YatriRPatel/DSA-Java/tree/master/1019-next-greater-node-in-linked-list) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1314-matrix-block-sum](https://github.com/YatriRPatel/DSA-Java/tree/master/1314-matrix-block-sum) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/YatriRPatel/DSA-Java/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/YatriRPatel/DSA-Java/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -136,6 +137,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0085-maximal-rectangle](https://github.com/YatriRPatel/DSA-Java/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1314-matrix-block-sum](https://github.com/YatriRPatel/DSA-Java/tree/master/1314-matrix-block-sum) |
 ## Divide and Conquer
 |  |
@@ -600,6 +602,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0993-cousins-in-binary-tree) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/YatriRPatel/DSA-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## DP on Trees
 |  |
