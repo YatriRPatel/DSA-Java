@@ -470,6 +470,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0437-path-sum-iii](https://github.com/YatriRPatel/DSA-Java/tree/master/0437-path-sum-iii) |
 | [0538-convert-bst-to-greater-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -606,6 +607,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0226-invert-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0542-01-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/YatriRPatel/DSA-Java/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0662-maximum-width-of-binary-tree) |
@@ -714,4 +716,12 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/YatriRPatel/DSA-Java/tree/master/0127-word-ladder) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
