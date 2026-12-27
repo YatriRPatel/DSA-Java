@@ -491,6 +491,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/YatriRPatel/DSA-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -632,6 +633,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0994-rotting-oranges](https://github.com/YatriRPatel/DSA-Java/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/YatriRPatel/DSA-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/YatriRPatel/DSA-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## DP on Trees
 |  |
 | ------- |
@@ -741,6 +743,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -753,4 +756,16 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
+## Topological Sort
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 <!---LeetCode Topics End-->
