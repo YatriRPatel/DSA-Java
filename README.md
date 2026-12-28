@@ -489,6 +489,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0993-cousins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/YatriRPatel/DSA-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
@@ -743,6 +744,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
@@ -768,4 +770,12 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 |  |
 | ------- |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
