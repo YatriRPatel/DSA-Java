@@ -467,6 +467,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0145-binary-tree-postorder-traversal](https://github.com/YatriRPatel/DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/YatriRPatel/DSA-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/YatriRPatel/DSA-Java/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -616,6 +617,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0127-word-ladder](https://github.com/YatriRPatel/DSA-Java/tree/master/0127-word-ladder) |
 | [0199-binary-tree-right-side-view](https://github.com/YatriRPatel/DSA-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/YatriRPatel/DSA-Java/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/YatriRPatel/DSA-Java/tree/master/0417-pacific-atlantic-water-flow) |
@@ -741,6 +743,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
@@ -749,6 +752,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
 ## Graph Coloring
 |  |
@@ -761,6 +765,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
