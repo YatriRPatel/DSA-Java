@@ -487,6 +487,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0733-flood-fill](https://github.com/YatriRPatel/DSA-Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0993-cousins-in-binary-tree) |
@@ -631,6 +632,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0733-flood-fill](https://github.com/YatriRPatel/DSA-Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0909-snakes-and-ladders](https://github.com/YatriRPatel/DSA-Java/tree/master/0909-snakes-and-ladders) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -750,6 +752,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0547-number-of-provinces](https://github.com/YatriRPatel/DSA-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/YatriRPatel/DSA-Java/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
@@ -770,14 +773,17 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | ------- |
 | [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Tarjan's SCC Algorithm
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Biconnected Component
 |  |
