@@ -53,6 +53,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/YatriRPatel/DSA-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/YatriRPatel/DSA-Java/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YatriRPatel/DSA-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
@@ -136,6 +137,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/YatriRPatel/DSA-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/YatriRPatel/DSA-Java/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/YatriRPatel/DSA-Java/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Matrix
 |  |
 | ------- |
@@ -231,6 +233,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/YatriRPatel/DSA-Java/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/YatriRPatel/DSA-Java/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/YatriRPatel/DSA-Java/tree/master/1544-make-the-string-great) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/YatriRPatel/DSA-Java/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Greedy
 |  |
@@ -754,12 +757,14 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
 | [1192-critical-connections-in-a-network](https://github.com/YatriRPatel/DSA-Java/tree/master/1192-critical-connections-in-a-network) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0797-all-paths-from-source-to-target](https://github.com/YatriRPatel/DSA-Java/tree/master/0797-all-paths-from-source-to-target) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -774,6 +779,7 @@ Java solutions for Data Structures &amp; Algorithms problems from LeetCode.
 | [0207-course-schedule](https://github.com/YatriRPatel/DSA-Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/YatriRPatel/DSA-Java/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/YatriRPatel/DSA-Java/tree/master/0802-find-eventual-safe-states) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/YatriRPatel/DSA-Java/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/YatriRPatel/DSA-Java/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
